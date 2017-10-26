@@ -1,1 +1,1 @@
-Welcome to the gri-cengo-kit wiki!
+Welcome to the cengo-kit wiki!
